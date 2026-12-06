@@ -1,0 +1,486 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126605855256985600"
+      ],
+      "media_source_tweet_id": [
+        "2126606692645576899"
+      ]
+    },
+    "author_id": "1499470341734907907",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "J-POP",
+          "id": "810938095772123136",
+          "name": "J-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      }
+    ],
+    "conversation_id": "2126983317988004028",
+    "created_at": "2026-11-29T10:15:15.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T11:15:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126983317988004028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "548078863",
+          "start": 3,
+          "username": "nagi0467"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2n6svcTDk2",
+          "end": 42,
+          "expanded_url": "https://x.com/nagi0467/status/2126606692645576899/photo/1",
+          "media_key": "3_2126605855256985600",
+          "start": 19,
+          "url": "https://t.co/2n6svcTDk2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126983317988004028",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126605855256985600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3096
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126606692645576899",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nagi0467: ヨルシカ https://t.co/2n6svcTDk2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2126605855256985600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYM4whPbwAAQrm9.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126605855256985600"
+          ],
+          "media_source_tweet_id": [
+            "2126606692645576899"
+          ]
+        },
+        "author_id": "1499470341734907907",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          }
+        ],
+        "conversation_id": "2126983317988004028",
+        "created_at": "2026-11-29T10:15:15.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126983317988004028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "548078863",
+              "start": 3,
+              "username": "nagi0467"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2n6svcTDk2",
+              "end": 42,
+              "expanded_url": "https://x.com/nagi0467/status/2126606692645576899/photo/1",
+              "media_key": "3_2126605855256985600",
+              "start": 19,
+              "url": "https://t.co/2n6svcTDk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126983317988004028",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126605855256985600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3096
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126606692645576899",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nagi0467: ヨルシカ https://t.co/2n6svcTDk2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126605855256985600"
+          ]
+        },
+        "author_id": "548078863",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          }
+        ],
+        "conversation_id": "2126606692645576899",
+        "created_at": "2026-11-28T09:18:40.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:18:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126606692645576899"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2n6svcTDk2",
+              "end": 28,
+              "expanded_url": "https://x.com/nagi0467/status/2126606692645576899/photo/1",
+              "media_key": "3_2126605855256985600",
+              "start": 5,
+              "url": "https://t.co/2n6svcTDk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126606692645576899",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126605855256985600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1499,
+          "impression_count": 645440,
+          "like_count": 57464,
+          "quote_count": 44,
+          "reply_count": 32,
+          "retweet_count": 3096
+        },
+        "reply_settings": "everyone",
+        "text": "ヨルシカ https://t.co/2n6svcTDk2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2126983317988004028",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10923,
+          "following_count": 981,
+          "like_count": 32871,
+          "listed_count": 31,
+          "media_count": 90,
+          "tweet_count": 21665
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-08T02:38:37.000Z",
+        "description": "🦌写真集予約受付中: https://t.co/i6Y5Juaj6x北海道でエゾシカ等の写真撮ってます/道東移住/📸sony/ご依頼はDMでお願いします！🙇‍♂️/写真展 #毎日野付 #しかしかかたん /🏆 日本の自然写真コンテスト最優秀賞 G20観光大臣会合フォトコン最優秀賞 等",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 86,
+                "tag": "毎日野付"
+              },
+              {
+                "end": 100,
+                "start": 92,
+                "tag": "しかしかかたん"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "amzn.asia/d/09m1MjG1",
+                "end": 34,
+                "expanded_url": "https://amzn.asia/d/09m1MjG1",
+                "start": 11,
+                "url": "https://t.co/i6Y5Juaj6x"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "koheinagira.com",
+                "end": 23,
+                "expanded_url": "https://www.koheinagira.com",
+                "start": 0,
+                "url": "https://t.co/Rb8Gwcw9W9"
+              }
+            ]
+          }
+        },
+        "id": "548078863",
+        "is_identity_verified": false,
+        "location": "北海道 釧路市",
+        "most_recent_tweet_id": "2126805839658770697",
+        "name": "柳楽 航平 | Kohei NAGIRA",
+        "pinned_tweet_id": "2098007122600710327",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/548078863/1679410496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1743956951355252736/1aQWf_br_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21086,
+          "following_count": 789,
+          "like_count": 22293,
+          "listed_count": 164,
+          "media_count": 2262,
+          "tweet_count": 22168
+        },
+        "url": "https://t.co/Rb8Gwcw9W9",
+        "username": "nagi0467",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

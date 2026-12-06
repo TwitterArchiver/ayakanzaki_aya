@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "1882086772617945117",
+    "created_at": "2025-01-30T22:52:40.000Z",
+    "edit_controls": {
+      "editable_until": "2025-01-30T23:52:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1885098836344905890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1934457308",
+          "start": 0,
+          "username": "KKFOX5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1885098836344905890",
+    "in_reply_to_user_id": "1934457308",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1882650863585681498",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KKFOX5 真的！終究還是老師扛下了所有"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "1882086772617945117",
+        "created_at": "2025-01-30T22:52:40.000Z",
+        "edit_controls": {
+          "editable_until": "2025-01-30T23:52:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1885098836344905890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1934457308",
+              "start": 0,
+              "username": "KKFOX5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1885098836344905890",
+        "in_reply_to_user_id": "1934457308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1882650863585681498",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KKFOX5 真的！終究還是老師扛下了所有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934457308",
+        "conversation_id": "1882086772617945117",
+        "created_at": "2025-01-24T04:45:18.000Z",
+        "edit_controls": {
+          "editable_until": "2025-01-24T05:45:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1882650863585681498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1499470341734907907",
+              "start": 0,
+              "username": "ayakanzaki_aya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1882650863585681498",
+        "in_reply_to_user_id": "1499470341734907907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1882086772617945117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayakanzaki_aya 他化學課都在睡覺嗎\n我覺得老師很可憐"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "15さい。ねこ、紫と絵✐⋆꙳⋆ ✧\nお仕事の依頼DMください \nよろしくお願いします꜀(^. ̫ .^꜀ )꜆੭\n❖AI学習 · 無断使用 · 無断転載 · 全部禁止❖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9jMm"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "location": "家裏蹲",
+        "name": "あやAya🪻",
+        "pinned_tweet_id": "1869247657853727010",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874506906754015232/lGJ_3FS4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4343,
+          "following_count": 989,
+          "like_count": 28298,
+          "listed_count": 10,
+          "media_count": 122,
+          "tweet_count": 17862
+        },
+        "url": "https://t.co/z3yK0o9jMm",
+        "username": "ayakanzaki_aya",
+        "verified": false
+      },
+      {
+        "created_at": "2013-10-04T14:36:11.000Z",
+        "description": "推特專門拿來看圖以及虛擬VT\nYT  https://t.co/FdUAefxkg7\n推特  https://t.co/sWKIBnh4LI",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UC9pXp…",
+                "end": 42,
+                "expanded_url": "https://www.youtube.com/channel/UC9pXpmr_eYeVMGS0lVt5vuw",
+                "start": 19,
+                "url": "https://t.co/FdUAefxkg7"
+              },
+              {
+                "display_url": "twitter.com/JinBee_v",
+                "end": 70,
+                "expanded_url": "https://twitter.com/JinBee_v",
+                "start": 47,
+                "url": "https://t.co/sWKIBnh4LI"
+              }
+            ]
+          }
+        },
+        "id": "1934457308",
+        "name": "KKFOX",
+        "pinned_tweet_id": "1568199571234516992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/809072938854948865/3MPeZysi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 710,
+          "like_count": 28092,
+          "listed_count": 27,
+          "media_count": 315,
+          "tweet_count": 7161
+        },
+        "username": "KKFOX5",
+        "verified": false
+      }
+    ]
+  }
+}

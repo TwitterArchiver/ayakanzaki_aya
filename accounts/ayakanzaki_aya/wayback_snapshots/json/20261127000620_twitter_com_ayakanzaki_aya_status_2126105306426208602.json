@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "2125405999846793271",
+    "created_at": "2026-11-27T00:06:20.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T01:06:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126105306426208602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "4903002618",
+          "start": 0,
+          "username": "wen35892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126105306426208602",
+    "in_reply_to_user_id": "4903002618",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125491839000268975",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wen35892 歪頭～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "2125405999846793271",
+        "created_at": "2026-11-27T00:06:20.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:06:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126105306426208602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "4903002618",
+              "start": 0,
+              "username": "wen35892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126105306426208602",
+        "in_reply_to_user_id": "4903002618",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125491839000268975",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wen35892 歪頭～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4903002618",
+        "conversation_id": "2125405999846793271",
+        "created_at": "2026-11-25T07:28:38.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:28:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125491839000268975"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1499470341734907907",
+              "start": 0,
+              "username": "ayakanzaki_aya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125491839000268975",
+        "in_reply_to_user_id": "1499470341734907907",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125405999846793271",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayakanzaki_aya 歪頭~~~"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2126105322951782810",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10923,
+          "following_count": 981,
+          "like_count": 32870,
+          "listed_count": 31,
+          "media_count": 90,
+          "tweet_count": 21660
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-13T18:32:02.000Z",
+        "description": "不正經/肝話系，設定：巨嘴鴉，中文⭕、台語⭕、英語🤏，\n不專業自行車維修工、平日露營推廣。\n廢片區：https://t.co/lBr00wxPi1\n棉花糖：https://t.co/boGMjDEQaf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "reurl.cc/Q4bQa0",
+                "end": 73,
+                "expanded_url": "http://reurl.cc/Q4bQa0",
+                "start": 50,
+                "url": "https://t.co/lBr00wxPi1"
+              },
+              {
+                "display_url": "reurl.cc/LN8KG9",
+                "end": 101,
+                "expanded_url": "http://reurl.cc/LN8KG9",
+                "start": 78,
+                "url": "https://t.co/boGMjDEQaf"
+              }
+            ]
+          }
+        },
+        "id": "4903002618",
+        "is_identity_verified": false,
+        "location": "西太平洋某島嶼",
+        "most_recent_tweet_id": "2126062325711200320",
+        "name": "迷途鴉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4903002618/1678425580",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/698577985700401152/JWpnK4zu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 706,
+          "like_count": 27083,
+          "listed_count": 0,
+          "media_count": 4389,
+          "tweet_count": 13118
+        },
+        "url": "",
+        "username": "wen35892",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

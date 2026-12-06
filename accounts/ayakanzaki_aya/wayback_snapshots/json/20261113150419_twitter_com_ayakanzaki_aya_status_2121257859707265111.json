@@ -1,0 +1,926 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121183000566321153",
+        "3_2121183009072349185",
+        "3_2121183015040929792",
+        "3_2121183022871642113",
+        "3_2121183029473558529",
+        "3_2121183034879967232",
+        "3_2121183042761093120",
+        "3_2121183048603721728",
+        "3_2121183055142633474",
+        "3_2121183062998618112",
+        "3_2121183069172649984",
+        "3_2121183074713272320",
+        "3_2121183080190967808",
+        "3_2121183085127737345"
+      ],
+      "media_source_tweet_id": [
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974",
+        "2121183090605473974"
+      ]
+    },
+    "author_id": "1499470341734907907",
+    "conversation_id": "2121257859707265111",
+    "created_at": "2026-11-13T15:04:19.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:04:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121257859707265111"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1845833774212546560",
+          "start": 3,
+          "username": "amecino_75"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/1",
+          "media_key": "3_2121183000566321153",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/2",
+          "media_key": "3_2121183009072349185",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/3",
+          "media_key": "3_2121183015040929792",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/4",
+          "media_key": "3_2121183022871642113",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/5",
+          "media_key": "3_2121183029473558529",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/6",
+          "media_key": "3_2121183034879967232",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/7",
+          "media_key": "3_2121183042761093120",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/8",
+          "media_key": "3_2121183048603721728",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/9",
+          "media_key": "3_2121183055142633474",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/10",
+          "media_key": "3_2121183062998618112",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/11",
+          "media_key": "3_2121183069172649984",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/12",
+          "media_key": "3_2121183074713272320",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/13",
+          "media_key": "3_2121183080190967808",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        },
+        {
+          "display_url": "pic.x.com/iXgsWti7Kx",
+          "end": 51,
+          "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/14",
+          "media_key": "3_2121183085127737345",
+          "start": 28,
+          "url": "https://t.co/iXgsWti7Kx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121257859707265111",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121183000566321153"
+      },
+      {
+        "media_key": "3_2121183009072349185"
+      },
+      {
+        "media_key": "3_2121183015040929792"
+      },
+      {
+        "media_key": "3_2121183022871642113"
+      },
+      {
+        "media_key": "3_2121183029473558529"
+      },
+      {
+        "media_key": "3_2121183034879967232"
+      },
+      {
+        "media_key": "3_2121183042761093120"
+      },
+      {
+        "media_key": "3_2121183048603721728"
+      },
+      {
+        "media_key": "3_2121183055142633474"
+      },
+      {
+        "media_key": "3_2121183062998618112"
+      },
+      {
+        "media_key": "3_2121183069172649984"
+      },
+      {
+        "media_key": "3_2121183074713272320"
+      },
+      {
+        "media_key": "3_2121183080190967808"
+      },
+      {
+        "media_key": "3_2121183085127737345"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1665
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121183090605473974",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amecino_75: だから僕は音楽を辞めた https://t.co/iXgsWti7Kx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2121183000566321153",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0s1RaUAE_DsT.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183009072349185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0tU9aAAEAlC2.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183015040929792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0trMbUAAJdNJ.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183022871642113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0uIXagAE1CwS.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183029473558529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0ug9bwAEOakc.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183034879967232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0u1GbAAAt5Eb.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183042761093120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0vSdbcAAjHf2.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183048603721728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0voOa4AAq4pX.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183055142633474",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0wAlawAIBgbF.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183062998618112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0wd2bkAAL0zp.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183069172649984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0w02b0AAt1eZ.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183074713272320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0xJfbAAA4a_8.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183080190967808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0xd5aAAAOa1B.jpg",
+        "width": 400
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2121183085127737345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_0xwSbIAE53xL.jpg",
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121183000566321153",
+            "3_2121183009072349185",
+            "3_2121183015040929792",
+            "3_2121183022871642113",
+            "3_2121183029473558529",
+            "3_2121183034879967232",
+            "3_2121183042761093120",
+            "3_2121183048603721728",
+            "3_2121183055142633474",
+            "3_2121183062998618112",
+            "3_2121183069172649984",
+            "3_2121183074713272320",
+            "3_2121183080190967808",
+            "3_2121183085127737345"
+          ],
+          "media_source_tweet_id": [
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974",
+            "2121183090605473974"
+          ]
+        },
+        "author_id": "1499470341734907907",
+        "conversation_id": "2121257859707265111",
+        "created_at": "2026-11-13T15:04:19.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:04:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121257859707265111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1845833774212546560",
+              "start": 3,
+              "username": "amecino_75"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/1",
+              "media_key": "3_2121183000566321153",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/2",
+              "media_key": "3_2121183009072349185",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/3",
+              "media_key": "3_2121183015040929792",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/4",
+              "media_key": "3_2121183022871642113",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/5",
+              "media_key": "3_2121183029473558529",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/6",
+              "media_key": "3_2121183034879967232",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/7",
+              "media_key": "3_2121183042761093120",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/8",
+              "media_key": "3_2121183048603721728",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/9",
+              "media_key": "3_2121183055142633474",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/10",
+              "media_key": "3_2121183062998618112",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/11",
+              "media_key": "3_2121183069172649984",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/12",
+              "media_key": "3_2121183074713272320",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/13",
+              "media_key": "3_2121183080190967808",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 51,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/14",
+              "media_key": "3_2121183085127737345",
+              "start": 28,
+              "url": "https://t.co/iXgsWti7Kx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121257859707265111",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121183000566321153"
+          },
+          {
+            "media_key": "3_2121183009072349185"
+          },
+          {
+            "media_key": "3_2121183015040929792"
+          },
+          {
+            "media_key": "3_2121183022871642113"
+          },
+          {
+            "media_key": "3_2121183029473558529"
+          },
+          {
+            "media_key": "3_2121183034879967232"
+          },
+          {
+            "media_key": "3_2121183042761093120"
+          },
+          {
+            "media_key": "3_2121183048603721728"
+          },
+          {
+            "media_key": "3_2121183055142633474"
+          },
+          {
+            "media_key": "3_2121183062998618112"
+          },
+          {
+            "media_key": "3_2121183069172649984"
+          },
+          {
+            "media_key": "3_2121183074713272320"
+          },
+          {
+            "media_key": "3_2121183080190967808"
+          },
+          {
+            "media_key": "3_2121183085127737345"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1665
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121183090605473974",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amecino_75: だから僕は音楽を辞めた https://t.co/iXgsWti7Kx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121183000566321153",
+            "3_2121183009072349185",
+            "3_2121183015040929792",
+            "3_2121183022871642113",
+            "3_2121183029473558529",
+            "3_2121183034879967232",
+            "3_2121183042761093120",
+            "3_2121183048603721728",
+            "3_2121183055142633474",
+            "3_2121183062998618112",
+            "3_2121183069172649984",
+            "3_2121183074713272320",
+            "3_2121183080190967808",
+            "3_2121183085127737345"
+          ]
+        },
+        "author_id": "1845833774212546560",
+        "conversation_id": "2121183090605473974",
+        "created_at": "2026-11-13T10:07:13.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121183090605473974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/1",
+              "media_key": "3_2121183000566321153",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/2",
+              "media_key": "3_2121183009072349185",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/3",
+              "media_key": "3_2121183015040929792",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/4",
+              "media_key": "3_2121183022871642113",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/5",
+              "media_key": "3_2121183029473558529",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/6",
+              "media_key": "3_2121183034879967232",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/7",
+              "media_key": "3_2121183042761093120",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/8",
+              "media_key": "3_2121183048603721728",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/9",
+              "media_key": "3_2121183055142633474",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/10",
+              "media_key": "3_2121183062998618112",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/11",
+              "media_key": "3_2121183069172649984",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/12",
+              "media_key": "3_2121183074713272320",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/13",
+              "media_key": "3_2121183080190967808",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            },
+            {
+              "display_url": "pic.x.com/iXgsWti7Kx",
+              "end": 35,
+              "expanded_url": "https://x.com/amecino_75/status/2121183090605473974/photo/14",
+              "media_key": "3_2121183085127737345",
+              "start": 12,
+              "url": "https://t.co/iXgsWti7Kx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121183090605473974",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121183000566321153"
+          },
+          {
+            "media_key": "3_2121183009072349185"
+          },
+          {
+            "media_key": "3_2121183015040929792"
+          },
+          {
+            "media_key": "3_2121183022871642113"
+          },
+          {
+            "media_key": "3_2121183029473558529"
+          },
+          {
+            "media_key": "3_2121183034879967232"
+          },
+          {
+            "media_key": "3_2121183042761093120"
+          },
+          {
+            "media_key": "3_2121183048603721728"
+          },
+          {
+            "media_key": "3_2121183055142633474"
+          },
+          {
+            "media_key": "3_2121183062998618112"
+          },
+          {
+            "media_key": "3_2121183069172649984"
+          },
+          {
+            "media_key": "3_2121183074713272320"
+          },
+          {
+            "media_key": "3_2121183080190967808"
+          },
+          {
+            "media_key": "3_2121183085127737345"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1728,
+          "impression_count": 137313,
+          "like_count": 10039,
+          "quote_count": 50,
+          "reply_count": 33,
+          "retweet_count": 1665
+        },
+        "reply_settings": "everyone",
+        "text": "だから僕は音楽を辞めた https://t.co/iXgsWti7Kx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbk7m0\nたまに。。。：https://t.co/38GEbLiB6E",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbk7m0"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLiB6E"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9jMm"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2121257859707265111",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1787357452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10819,
+          "following_count": 978,
+          "like_count": 32867,
+          "listed_count": 30,
+          "media_count": 90,
+          "tweet_count": 21649
+        },
+        "url": "https://t.co/z3yK0o9jMm",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T14:29:48.000Z",
+        "description": "後書き/ZENSEⅡ/ヨルシカ/♂/素敵なアイコン⇨@Artemis_L_Y様\n\n変なこと言ってる⇨https://t.co/fGcfmWbe5k",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "Artemis_L_Y"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "note.com/spring_34se",
+                "end": 73,
+                "expanded_url": "https://note.com/spring_34se",
+                "start": 50,
+                "url": "https://t.co/fGcfmWbe5k"
+              }
+            ]
+          }
+        },
+        "id": "1845833774212546560",
+        "is_identity_verified": false,
+        "location": "火星",
+        "most_recent_tweet_id": "2121245149741174817",
+        "name": "うた◂Ⓘ▸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845833774212546560/1782293634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013473374110904321/ketoQHAy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2042,
+          "following_count": 1701,
+          "like_count": 52851,
+          "listed_count": 7,
+          "media_count": 632,
+          "tweet_count": 8631
+        },
+        "url": "",
+        "username": "amecino_75",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

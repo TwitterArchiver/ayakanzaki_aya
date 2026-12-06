@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "2109872846197698687",
+    "created_at": "2026-10-13T14:57:26.000Z",
+    "display_text_range": [
+      10,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T15:57:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110022102262939957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1227305845160992768",
+          "start": 0,
+          "username": "aj11735_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110022102262939957",
+    "in_reply_to_user_id": "1227305845160992768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110021693305696509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aj11735_ 確實啦 但我認識的很多有女朋友的頂獵都是很會講幹話聊天就是了 說不定要往這方面修煉一下（？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "2109872846197698687",
+        "created_at": "2026-10-13T14:57:26.000Z",
+        "display_text_range": [
+          10,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:57:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110022102262939957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1227305845160992768",
+              "start": 0,
+              "username": "aj11735_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110022102262939957",
+        "in_reply_to_user_id": "1227305845160992768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110021693305696509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aj11735_ 確實啦 但我認識的很多有女朋友的頂獵都是很會講幹話聊天就是了 說不定要往這方面修煉一下（？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1227305845160992768",
+        "conversation_id": "2109872846197698687",
+        "created_at": "2026-10-13T14:55:48.000Z",
+        "display_text_range": [
+          16,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110021693305696509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1499470341734907907",
+              "start": 0,
+              "username": "ayakanzaki_aya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110021693305696509",
+        "in_reply_to_user_id": "1499470341734907907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110020876125302902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayakanzaki_aya 在網絡聊天還是比較收斂一點 到了現實才比較正常 畢竟怕不小心踩到別人的線"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbk7m0\nたまに。。。：https://t.co/38GEbLiB6E",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbk7m0"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLiB6E"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9jMm"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2110022102262939957",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1787357452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10821,
+          "following_count": 979,
+          "like_count": 32834,
+          "listed_count": 29,
+          "media_count": 98,
+          "tweet_count": 21635
+        },
+        "url": "https://t.co/z3yK0o9jMm",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T19:05:39.000Z",
+        "description": "港仔FPS邊緣人 最喜歡可愛ㄌㄌ  棉花糖留言：https://t.co/1pizhcN8jk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/6xkx2ujwp4yopk…",
+                "end": 47,
+                "expanded_url": "https://marshmallow-qa.com/6xkx2ujwp4yopkl?t=ZVgmeu&utm_medium=url_text&",
+                "start": 24,
+                "url": "https://t.co/1pizhcN8jk"
+              }
+            ]
+          }
+        },
+        "id": "1227305845160992768",
+        "is_identity_verified": false,
+        "location": "Tuen Mun District, Hong Kong",
+        "most_recent_tweet_id": "2110021693305696509",
+        "name": "欸杰AJ🐦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1227305845160992768/1640078237",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1769659276887531520/vVYz3hmx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1889,
+          "following_count": 512,
+          "like_count": 38207,
+          "listed_count": 4,
+          "media_count": 119,
+          "tweet_count": 3232
+        },
+        "url": "",
+        "username": "aj11735_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

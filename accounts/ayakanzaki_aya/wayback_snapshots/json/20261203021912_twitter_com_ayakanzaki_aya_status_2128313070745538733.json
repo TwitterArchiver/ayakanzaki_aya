@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128313068358938624"
+      ]
+    },
+    "author_id": "1499470341734907907",
+    "conversation_id": "2128313070745538733",
+    "created_at": "2026-12-03T02:19:12.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T03:19:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128313070745538733"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6l9bVSkkep",
+          "end": 30,
+          "expanded_url": "https://x.com/ayakanzaki_aya/status/2128313070745538733/photo/1",
+          "media_key": "3_2128313068358938624",
+          "start": 7,
+          "url": "https://t.co/6l9bVSkkep"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128313070745538733",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128313068358938624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "（超級驕傲臉 https://t.co/6l9bVSkkep"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2128313068358938624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlJdZpbMAAWRbn.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128313068358938624"
+          ]
+        },
+        "author_id": "1499470341734907907",
+        "conversation_id": "2128313070745538733",
+        "created_at": "2026-12-03T02:19:12.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T03:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128313070745538733"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6l9bVSkkep",
+              "end": 30,
+              "expanded_url": "https://x.com/ayakanzaki_aya/status/2128313070745538733/photo/1",
+              "media_key": "3_2128313068358938624",
+              "start": 7,
+              "url": "https://t.co/6l9bVSkkep"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128313070745538733",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128313068358938624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "（超級驕傲臉 https://t.co/6l9bVSkkep"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2128313070745538733",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10917,
+          "following_count": 982,
+          "like_count": 32872,
+          "listed_count": 30,
+          "media_count": 92,
+          "tweet_count": 21670
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

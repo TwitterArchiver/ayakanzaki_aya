@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "2107744498990088351",
+    "created_at": "2026-10-07T17:45:45.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T18:45:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107890136432443665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1818698858903617538",
+          "start": 0,
+          "username": "komeooka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107890136432443665",
+    "in_reply_to_user_id": "1818698858903617538",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107744498990088351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@komeooka 舉手！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "2107744498990088351",
+        "created_at": "2026-10-07T17:45:45.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:45:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107890136432443665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1818698858903617538",
+              "start": 0,
+              "username": "komeooka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107890136432443665",
+        "in_reply_to_user_id": "1818698858903617538",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107744498990088351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@komeooka 舉手！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1818698858903617538",
+        "conversation_id": "2107744498990088351",
+        "created_at": "2026-10-07T08:07:03.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T09:07:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107744498990088351"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107744498990088351",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3817,
+          "like_count": 152,
+          "quote_count": 1,
+          "reply_count": 49,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "不知道有沒有想要連動\n做訪談、繪圖相關直播\n或是單純認識一起聊天玩遊戲的V朋朋\n\n或是一直想認識但是沒有契機的V朋朋！！\n\n剛好看到這篇貼文的話\n在底下留言我會去私訊你我的DC\n以後想到要連動直接揪起來\n\n沒有的話我就……\n我就……默默消失✌️😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbk7m0\nたまに。。。：https://t.co/38GEbLiB6E",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbk7m0"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLiB6E"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9jMm"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2107890136432443665",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1787357452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10826,
+          "following_count": 979,
+          "like_count": 32834,
+          "listed_count": 29,
+          "media_count": 98,
+          "tweet_count": 21628
+        },
+        "url": "https://t.co/z3yK0o9jMm",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-31T17:23:20.000Z",
+        "description": "0元出道  頻道全部自己畫自己做的繪師Vtuber\n♦️YouTube  🔗 https://t.co/Ibj2NndJjA\n♦️繪圖委託 🔗 https://t.co/a5aowIHzFS\n\n | 配信感想　　　　　#米多花生\n | 一般二創　　　　　#多畫多花\n | R向二創　　　　　 #R米多花",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 114,
+                "start": 109,
+                "tag": "米多花生"
+              },
+              {
+                "end": 132,
+                "start": 127,
+                "tag": "多畫多花"
+              },
+              {
+                "end": 151,
+                "start": 146,
+                "tag": "R米多花"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "reurl.cc/j6440p",
+                "end": 62,
+                "expanded_url": "https://reurl.cc/j6440p",
+                "start": 39,
+                "url": "https://t.co/Ibj2NndJjA"
+              },
+              {
+                "display_url": "reurl.cc/DxMM5E",
+                "end": 95,
+                "expanded_url": "https://reurl.cc/DxMM5E",
+                "start": 72,
+                "url": "https://t.co/a5aowIHzFS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/komeooka",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/komeooka",
+                "start": 0,
+                "url": "https://t.co/wtBUcBm8u5"
+              }
+            ]
+          }
+        },
+        "id": "1818698858903617538",
+        "is_identity_verified": false,
+        "location": "連動 | 工商合作邀約：komeooka@gmail.com",
+        "most_recent_tweet_id": "2107821144866967573",
+        "name": "米多花 Komeooka",
+        "pinned_tweet_id": "2100921206463725950",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1818698858903617538/1787954657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093459535008878592/yMgnSMTe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2668,
+          "following_count": 38,
+          "like_count": 1701,
+          "listed_count": 8,
+          "media_count": 608,
+          "tweet_count": 1211
+        },
+        "url": "https://t.co/wtBUcBm8u5",
+        "username": "komeooka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

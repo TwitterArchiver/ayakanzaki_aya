@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "2127561475694920074",
+    "created_at": "2026-12-01T00:32:38.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:32:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127561475694920074"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/alice0000159/s…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/alice0000159/status/2127027777211596912",
+          "start": 11,
+          "url": "https://t.co/ddf7lc8Pmk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127561475694920074",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127027777211596912",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我畫的我畫的我畫的！ https://t.co/ddf7lc8Pmk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3840,
+        "media_key": "3_2127025904924913664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYS2yoMacAAfmU3.jpg",
+        "width": 3840
+      },
+      {
+        "height": 3840,
+        "media_key": "3_2127025918854184960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYS2zcFaQAAchn8.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "2127561475694920074",
+        "created_at": "2026-12-01T00:32:38.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:32:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127561475694920074"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alice0000159/s…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/alice0000159/status/2127027777211596912",
+              "start": 11,
+              "url": "https://t.co/ddf7lc8Pmk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127561475694920074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127027777211596912",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我畫的我畫的我畫的！ https://t.co/ddf7lc8Pmk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127025904924913664",
+            "3_2127025918854184960"
+          ]
+        },
+        "author_id": "1843749774786473986",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127027777211596912",
+        "created_at": "2026-11-29T13:11:55.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:11:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127027777211596912"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PSY5Scz4Qi",
+              "end": 146,
+              "expanded_url": "https://x.com/alice0000159/status/2127027777211596912/photo/1",
+              "media_key": "3_2127025904924913664",
+              "start": 123,
+              "url": "https://t.co/PSY5Scz4Qi"
+            },
+            {
+              "display_url": "pic.x.com/PSY5Scz4Qi",
+              "end": 146,
+              "expanded_url": "https://x.com/alice0000159/status/2127027777211596912/photo/2",
+              "media_key": "3_2127025918854184960",
+              "start": 123,
+              "url": "https://t.co/PSY5Scz4Qi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127027777211596912",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127025904924913664"
+          },
+          {
+            "media_key": "3_2127025918854184960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 202,
+                "start": 198,
+                "tag": "十塔箱"
+              },
+              {
+                "end": 212,
+                "start": 203,
+                "tag": "台灣Vtuber"
+              },
+              {
+                "end": 216,
+                "start": 213,
+                "tag": "台V"
+              },
+              {
+                "end": 224,
+                "start": 217,
+                "tag": "Vtuber"
+              }
+            ]
+          },
+          "text": "💛有些相遇，值得好好收藏。\n\n本公主第一次周邊，怎麼能輕易錯過？\n\n各位敲碗已久的通販來了~🫶\n\n冰塊子民紀念壓克力吊飾套組，以可愛冰塊子民造型收藏每一份喜愛與回憶。\n\nAlice公主殿下與冰民們三個一組，完整收藏🧊\n\n別讓喜歡只停留在螢幕裡。 把這份心動，真正帶在身邊~帶著本公主一起參與生活拍照記錄生活吧👑\n\n🛒 飛船商店街、十塔星飛船總部線上開賣中！\n\n(商品連結/說明直播留言處下收)\n\n#十塔箱 #台灣Vtuber #台V #Vtuber"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 465,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "💛有些相遇，值得好好收藏。\n\n本公主第一次周邊，怎麼能輕易錯過？\n\n各位敲碗已久的通販來了~🫶\n\n冰塊子民紀念壓克力吊飾套組，以可愛冰塊子民造型收藏每一份喜愛與回憶。\n\nAlice公主殿下與冰民們三個一組，完整收藏🧊\n\n別讓喜歡只停留在螢幕裡。 https://t.co/PSY5Scz4Qi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2127561475694920074",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10921,
+          "following_count": 982,
+          "like_count": 32872,
+          "listed_count": 32,
+          "media_count": 90,
+          "tweet_count": 21668
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T20:26:25.000Z",
+        "description": "【期許文字能帶給人溫度的十塔星冷笑話國公主】 等一下！我的宇舶⋯⋯啊？貴安！Alice是一位愛好冷笑話，忘記帶地球語翻譯機十塔星公主💛V皮資訊：@KenKenMo6 (X) \n 🧊粉絲名：冰塊子民 💝二創 #Alice皇家畫廊 （禁獵奇）🛎️召喚 #Alice你看",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 113,
+                "start": 103,
+                "tag": "Alice皇家畫廊"
+              },
+              {
+                "end": 132,
+                "start": 124,
+                "tag": "Alice你看"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 82,
+                "start": 72,
+                "username": "KenKenMo6"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/alice0000159",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/alice0000159",
+                "start": 0,
+                "url": "https://t.co/oe6ZRxqEfI"
+              }
+            ]
+          }
+        },
+        "id": "1843749774786473986",
+        "is_identity_verified": false,
+        "location": "YouTube、綠界、Linktree",
+        "most_recent_tweet_id": "2127424172532154425",
+        "name": "Alice公主殿下🧊無聲冷笑話系💛個人勢VT【十塔箱】",
+        "pinned_tweet_id": "2127027777211596912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843749774786473986/1795957269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004558700372234241/BinhRyZw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 484,
+          "following_count": 836,
+          "like_count": 3755,
+          "listed_count": 1,
+          "media_count": 318,
+          "tweet_count": 3129
+        },
+        "url": "https://t.co/oe6ZRxqEfI",
+        "username": "alice0000159",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

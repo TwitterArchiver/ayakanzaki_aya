@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "conversation_id": "2108622201033482260",
+    "created_at": "2026-10-09T18:14:43.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T19:14:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108622201033482260"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aoihinamori/st…",
+          "end": 129,
+          "expanded_url": "https://twitter.com/aoihinamori/status/2108374171214647340",
+          "start": 106,
+          "url": "https://t.co/6WFEreB3an"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108622201033482260",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108374171214647340",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "關於我的不重要資訊：\n1.不會也不喜歡化妝，所以每次出門都必定是素顏\n2.畫好看的圖的秘訣是從不練習對著一張圖死磕到底直到自己滿意\n3.很不擅長記人名和長相，到高三快畢業才知道一直以來會跟我打招呼的人是學校校長 https://t.co/6WFEreB3an"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "conversation_id": "2108622201033482260",
+        "created_at": "2026-10-09T18:14:43.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T19:14:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108622201033482260"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aoihinamori/st…",
+              "end": 129,
+              "expanded_url": "https://twitter.com/aoihinamori/status/2108374171214647340",
+              "start": 106,
+              "url": "https://t.co/6WFEreB3an"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108622201033482260",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108374171214647340",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "關於我的不重要資訊：\n1.不會也不喜歡化妝，所以每次出門都必定是素顏\n2.畫好看的圖的秘訣是從不練習對著一張圖死磕到底直到自己滿意\n3.很不擅長記人名和長相，到高三快畢業才知道一直以來會跟我打招呼的人是學校校長 https://t.co/6WFEreB3an"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1336625870643945472",
+        "conversation_id": "2108374171214647340",
+        "created_at": "2026-10-09T01:49:08.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T02:49:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108374171214647340"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/caren_vtuber/s…",
+              "end": 111,
+              "expanded_url": "https://twitter.com/caren_vtuber/status/2107782005828259889",
+              "start": 88,
+              "url": "https://t.co/3SzM9m6UBi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108374171214647340",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 66328,
+          "like_count": 877,
+          "quote_count": 18,
+          "reply_count": 25,
+          "retweet_count": 52
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107782005828259889",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "關於我的不重要的資訊：\n1.超愛化妝、最大的興趣就是在化妝台前待上2個小時研究妝容\n2.可以請輕鬆踏進專櫃，因為以前在專櫃上班，所以不害怕\n3.出國逛街連續走路18小時沒問題 https://t.co/3SzM9m6UBi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbk7m0\nたまに。。。：https://t.co/38GEbLiB6E",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbk7m0"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLiB6E"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9jMm"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2108622201033482260",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1787357452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10820,
+          "following_count": 979,
+          "like_count": 32832,
+          "listed_count": 29,
+          "media_count": 98,
+          "tweet_count": 21630
+        },
+        "url": "https://t.co/z3yK0o9jMm",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-09T10:57:05.000Z",
+        "description": "我是一隻很喜歡把食物吃出創意的吸血鬼護士。 阿歐依(アオイ)だよ~個人勢VTuber。 🍮合作邀約或其他工商聯絡👉aoihinamori1024@gmail.com 🍮FanArt：#Artforaoi 🍮分享給AOI的時候：#依起看 🍮通常標籤：#阿歐依 🍮R18創作：#歐依依阿依",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 101,
+                "start": 91,
+                "tag": "Artforaoi"
+              },
+              {
+                "end": 117,
+                "start": 113,
+                "tag": "依起看"
+              },
+              {
+                "end": 128,
+                "start": 124,
+                "tag": "阿歐依"
+              },
+              {
+                "end": 142,
+                "start": 136,
+                "tag": "歐依依阿依"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/aoihinamori",
+                "end": 23,
+                "expanded_url": "https://lit.link/aoihinamori",
+                "start": 0,
+                "url": "https://t.co/GHwE7OfUWu"
+              }
+            ]
+          }
+        },
+        "id": "1336625870643945472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108585123725930640",
+        "name": "Aoi-Hinamori Vtuber💉💖 🧛🏽‍♀️ 一隻吸血鬼",
+        "pinned_tweet_id": "2100123101380104426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1336625870643945472/1790144628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102645486817812480/9WVTg9Zs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60433,
+          "following_count": 1703,
+          "like_count": 105332,
+          "listed_count": 135,
+          "media_count": 6686,
+          "tweet_count": 53288
+        },
+        "url": "https://t.co/GHwE7OfUWu",
+        "username": "AoiHinamori",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
