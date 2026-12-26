@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1499470341734907907",
+    "card_uri": "https://t.co/j5bqjCq61O",
+    "conversation_id": "2131940984175141231",
+    "created_at": "2026-12-13T02:35:14.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T03:35:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131940984175141231"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "#vtuber #ayakanzaki大一基礎課程期末作業前前後後弄了兩個禮拜終於弄好了。。。我是插畫系的 日文也是半吊子 大...",
+          "display_url": "youtu.be/sp8pCKR_iQE?si…",
+          "end": 40,
+          "expanded_url": "https://youtu.be/sp8pCKR_iQE?si=c4D1MWA56rlK7yCG",
+          "images": [
+            {
+              "height": 720,
+              "url": "https://pbs.twimg.com/news_img/2131940988046426112/pi1S7SQj?format=jpg&name=orig",
+              "width": 1280
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2131940988046426112/pi1S7SQj?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 17,
+          "status": 200,
+          "title": "繪畫的理由。Aya",
+          "unwound_url": "https://www.youtube.com/watch?si=c4D1MWA56rlK7yCG&v=sp8pCKR_iQE&feature=youtu.be",
+          "url": "https://t.co/j5bqjCq61O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131940984175141231",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "關於我插畫系期末作業是動畫這件事\nhttps://t.co/j5bqjCq61O"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499470341734907907",
+        "card_uri": "https://t.co/j5bqjCq61O",
+        "conversation_id": "2131940984175141231",
+        "created_at": "2026-12-13T02:35:14.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131940984175141231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "#vtuber #ayakanzaki大一基礎課程期末作業前前後後弄了兩個禮拜終於弄好了。。。我是插畫系的 日文也是半吊子 大...",
+              "display_url": "youtu.be/sp8pCKR_iQE?si…",
+              "end": 40,
+              "expanded_url": "https://youtu.be/sp8pCKR_iQE?si=c4D1MWA56rlK7yCG",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2131940988046426112/pi1S7SQj?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2131940988046426112/pi1S7SQj?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 17,
+              "status": 200,
+              "title": "繪畫的理由。Aya",
+              "unwound_url": "https://www.youtube.com/watch?si=c4D1MWA56rlK7yCG&v=sp8pCKR_iQE&feature=youtu.be",
+              "url": "https://t.co/j5bqjCq61O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131940984175141231",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "關於我插畫系期末作業是動畫這件事\nhttps://t.co/j5bqjCq61O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2131940984175141231",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10904,
+          "following_count": 983,
+          "like_count": 32869,
+          "listed_count": 30,
+          "media_count": 93,
+          "tweet_count": 21675
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

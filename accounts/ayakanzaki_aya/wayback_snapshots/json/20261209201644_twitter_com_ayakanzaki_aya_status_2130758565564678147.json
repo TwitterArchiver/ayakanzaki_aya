@@ -1,0 +1,783 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130635050844827648"
+      ],
+      "media_source_tweet_id": [
+        "2130635058314940887"
+      ]
+    },
+    "author_id": "1499470341734907907",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "J-POP",
+          "id": "810938095772123136",
+          "name": "J-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1565480777495638016",
+          "name": "Yorushika"
+        }
+      }
+    ],
+    "conversation_id": "2130758565564678147",
+    "created_at": "2026-12-09T20:16:44.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:16:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130758565564678147"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1348178425526120451",
+          "start": 3,
+          "username": "kleenophoto"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BKwetT3I6O",
+          "end": 55,
+          "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/1",
+          "media_key": "3_2130635050844827648",
+          "start": 32,
+          "url": "https://t.co/BKwetT3I6O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130758565564678147",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130635050844827648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 825
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130635058314940887",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kleenophoto: 心に響いたヨルシカの歌詞たち https://t.co/BKwetT3I6O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130635050844827648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkeaMAANgYr.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050777767937",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkOa8AEpXk3.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050836512768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkcbUAAhAdW.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050781970432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkPbEAAiSZs.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050786189313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkQbcAEThKM.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050823880704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkZakAArZVi.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050832269313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkbakAEHOg_.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050790391808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkRbkAAPOeh.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050823925760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkZbQAAADx4.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050844819456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkeaEAADc5D.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050790371329",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkRbQAEBn-4.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050782003200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkPbkAAuLR9.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050844844032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkeacAAwrmP.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050828152832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkabwAA2PH1.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050823856129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkZaMAEc2fK.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050844823552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSkeaIAAh9Li.jpg",
+        "width": 204
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130635050953924608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGJSk4a4AAV6dO.jpg",
+        "width": 204
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130635050844827648"
+          ],
+          "media_source_tweet_id": [
+            "2130635058314940887"
+          ]
+        },
+        "author_id": "1499470341734907907",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          }
+        ],
+        "conversation_id": "2130758565564678147",
+        "created_at": "2026-12-09T20:16:44.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:16:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130758565564678147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1348178425526120451",
+              "start": 3,
+              "username": "kleenophoto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 55,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/1",
+              "media_key": "3_2130635050844827648",
+              "start": 32,
+              "url": "https://t.co/BKwetT3I6O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130758565564678147",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130635050844827648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 825
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130635058314940887",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kleenophoto: 心に響いたヨルシカの歌詞たち https://t.co/BKwetT3I6O"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130635050844827648",
+            "3_2130635050777767937",
+            "3_2130635050836512768",
+            "3_2130635050781970432",
+            "3_2130635050786189313",
+            "3_2130635050823880704",
+            "3_2130635050832269313",
+            "3_2130635050790391808",
+            "3_2130635050823925760",
+            "3_2130635050844819456",
+            "3_2130635050790371329",
+            "3_2130635050782003200",
+            "3_2130635050844844032",
+            "3_2130635050828152832",
+            "3_2130635050823856129",
+            "3_2130635050844823552",
+            "3_2130635050953924608"
+          ]
+        },
+        "author_id": "1348178425526120451",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1565480777495638016",
+              "name": "Yorushika"
+            }
+          }
+        ],
+        "conversation_id": "2130635058314940887",
+        "created_at": "2026-12-09T12:05:57.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:05:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130635058314940887"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/1",
+              "media_key": "3_2130635050844827648",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/2",
+              "media_key": "3_2130635050777767937",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/3",
+              "media_key": "3_2130635050836512768",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/4",
+              "media_key": "3_2130635050781970432",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/5",
+              "media_key": "3_2130635050786189313",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/6",
+              "media_key": "3_2130635050823880704",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/7",
+              "media_key": "3_2130635050832269313",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/8",
+              "media_key": "3_2130635050790391808",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/9",
+              "media_key": "3_2130635050823925760",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/10",
+              "media_key": "3_2130635050844819456",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/11",
+              "media_key": "3_2130635050790371329",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/12",
+              "media_key": "3_2130635050782003200",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/13",
+              "media_key": "3_2130635050844844032",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/14",
+              "media_key": "3_2130635050828152832",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/15",
+              "media_key": "3_2130635050823856129",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/16",
+              "media_key": "3_2130635050844823552",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            },
+            {
+              "display_url": "pic.x.com/BKwetT3I6O",
+              "end": 38,
+              "expanded_url": "https://x.com/kleenophoto/status/2130635058314940887/photo/17",
+              "media_key": "3_2130635050953924608",
+              "start": 15,
+              "url": "https://t.co/BKwetT3I6O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130635058314940887",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130635050844827648"
+          },
+          {
+            "media_key": "3_2130635050777767937"
+          },
+          {
+            "media_key": "3_2130635050836512768"
+          },
+          {
+            "media_key": "3_2130635050781970432"
+          },
+          {
+            "media_key": "3_2130635050786189313"
+          },
+          {
+            "media_key": "3_2130635050823880704"
+          },
+          {
+            "media_key": "3_2130635050832269313"
+          },
+          {
+            "media_key": "3_2130635050790391808"
+          },
+          {
+            "media_key": "3_2130635050823925760"
+          },
+          {
+            "media_key": "3_2130635050844819456"
+          },
+          {
+            "media_key": "3_2130635050790371329"
+          },
+          {
+            "media_key": "3_2130635050782003200"
+          },
+          {
+            "media_key": "3_2130635050844844032"
+          },
+          {
+            "media_key": "3_2130635050828152832"
+          },
+          {
+            "media_key": "3_2130635050823856129"
+          },
+          {
+            "media_key": "3_2130635050844823552"
+          },
+          {
+            "media_key": "3_2130635050953924608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1787,
+          "impression_count": 153233,
+          "like_count": 6449,
+          "quote_count": 31,
+          "reply_count": 6,
+          "retweet_count": 825
+        },
+        "reply_settings": "everyone",
+        "text": "心に響いたヨルシカの歌詞たち https://t.co/BKwetT3I6O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T19:42:57.000Z",
+        "description": "絵を描いています꜀(^. .^꜀ )꜆੭┊お仕事募集中\n【連絡用メール】ayakanzaki0224@gmail.com\nFANBOX：https://t.co/yhbghbkFby\nたまに。。。：https://t.co/38GEbLj8Wc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ayakanzaki.fanbox.cc",
+                "end": 91,
+                "expanded_url": "https://ayakanzaki.fanbox.cc/",
+                "start": 68,
+                "url": "https://t.co/yhbghbkFby"
+              },
+              {
+                "display_url": "youtube.com/@ayakanzaki-aya",
+                "end": 122,
+                "expanded_url": "http://www.youtube.com/@ayakanzaki-aya",
+                "start": 99,
+                "url": "https://t.co/38GEbLj8Wc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/en/ayakanzaki0…",
+                "end": 23,
+                "expanded_url": "https://lit.link/en/ayakanzaki0224",
+                "start": 0,
+                "url": "https://t.co/z3yK0o9RBU"
+              }
+            ]
+          }
+        },
+        "id": "1499470341734907907",
+        "is_identity_verified": false,
+        "location": "家裏蹲",
+        "most_recent_tweet_id": "2130758565564678147",
+        "name": "Aya",
+        "pinned_tweet_id": "2067764318662258987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499470341734907907/1795642658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032171984910761984/-2tIuZ9c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10911,
+          "following_count": 982,
+          "like_count": 32872,
+          "listed_count": 30,
+          "media_count": 92,
+          "tweet_count": 21674
+        },
+        "url": "https://t.co/z3yK0o9RBU",
+        "username": "ayakanzaki_aya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-10T08:03:30.000Z",
+        "description": "撮ったり書いたりしています｜写真作家｜手書き文字デザイン｜そっと寄り添える言葉を｜見ている景色と合わせて完成する手書き文字のアクリルキーホルダー | 相談・お仕事はDMかメールまでお願いします→kleenophoto.info@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kleenophoto.base.shop/?utm_source=ig…",
+                "end": 23,
+                "expanded_url": "https://kleenophoto.base.shop/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+                "start": 0,
+                "url": "https://t.co/eBlWOTCbEk"
+              }
+            ]
+          }
+        },
+        "id": "1348178425526120451",
+        "is_identity_verified": false,
+        "location": "文字デザイン・写真撮影 依頼お受けしております。",
+        "most_recent_tweet_id": "2130655614695289150",
+        "name": "klee｜写真と手書き文字",
+        "pinned_tweet_id": "2122978753169199197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1348178425526120451/1685800367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1435534074735579139/chH8rimQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13828,
+          "following_count": 778,
+          "like_count": 79022,
+          "listed_count": 106,
+          "media_count": 1054,
+          "tweet_count": 9636
+        },
+        "url": "https://t.co/eBlWOTCbEk",
+        "username": "kleenophoto",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
